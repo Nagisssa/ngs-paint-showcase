@@ -1,4 +1,6 @@
-# Ngs Paint 0.11.11
+# Ngs Paint 0.11.11（历史草案）
+
+> 本页保留早期开发记录。安装请前往 [最新版下载页](https://cnb.cool/ngs-paint/Ngs-Paint-Release/-/releases/latest)，当前功能见 [项目介绍](README.md)。
 
 > Android 平板 + 数位笔的原生绘画应用。本版本为免费闭源发布。
 

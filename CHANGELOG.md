@@ -1,11 +1,37 @@
-# 更新日志 / Changelog
+# 更新记录
 
-本文件记录面向用户的版本变化。构建号、内部测试与文档变更不逐条列出。
-User-facing changes only. Build numbers, internal tests and documentation changes are omitted.
+[下载最新版](https://cnb.cool/ngs-paint/Ngs-Paint-Release/-/releases/latest) · [返回项目介绍](README.md)
 
-## 0.11.11（准备中 / In preparation）
+## 1.0.2 · 2026-12-17
 
-> 发布前会根据代码冻结结果调整；以 GitHub Release 说明为准。
+- 新增深色首页，支持最近项目、自定义图片、视频和背景音乐。默认使用深蓝灰几何循环动画。
+- 可拆分侧栏，笔刷组可直接试画、清空和收藏。
+- 新增数位板和手写笔两种模式。数位板模式默认开启，支持双指缩放、平移和旋转。手写笔模式支持基础绘画、双指撤销、三指重做和长按吸色，**仍在开发中，仅建议试用**。
+- 透明区域改用棋盘格显示。修复部分笔迹缩放后消失、鼠标在首页及侧栏上消失的问题，改善起笔、选区预览及旋转时的接缝显示。
+
+[下载 Ngs-Paint-1.0.2.apk](https://cnb.cool/ngs-paint/Ngs-Paint-Release/-/releases/download/v1.0.2/Ngs-Paint-1.0.2.apk) · 29,434,368 字节
+
+安装包 SHA-256
+
+```text
+772732f03ebac995bc736a6ee88e279175016cb997b920f230de459ff6380dce
+```
+
+## 1.0.1 · 2026-12-16
+
+鼠标点击蓝色滑条即可定位，按住左右拖动可以微调。可在「更多设置 → 输入 → 鼠标」调整滑条灵敏度。
+
+## 1.0 · 2026-12-16
+
+首个公开版本。支持压感绘画、面板布局、多图层液化、多个画稿标签、草稿恢复、笔刷导入和应用内更新。
+
+---
+
+## 早期开发记录
+
+以下为开发时的记录，安装包请以 [CNB 发布页](https://cnb.cool/ngs-paint/Ngs-Paint-Release/-/releases) 为准。
+
+### 0.11.11
 
 - **手写笔与压感设置**：按设备保存压感曲线、压感平滑、笔尖/橡皮端映射；压力只在输入层映射一次，避免二次曲线。
 - **顶部菜单补全**：编辑 / 图像 / 视图等菜单项与快捷键入口逐步补齐。
@@ -17,7 +43,7 @@ User-facing changes only. Build numbers, internal tests and documentation change
 - **系统光标**：画布外恢复系统光标，画布内继续隐藏。
 - **许可证**：切换为 Ngs Paint Freeware License 1.1（免费闭源，允许免费原样转发）。
 
-## 0.11.10（154）
+### 0.11.10（154）
 
 - 自由变换（Ctrl+T）：8 手柄缩放/镜像、框外拖动旋转、Enter 烘焙、Esc 还原。
 - 选区：套索 / 魔棒、蚂蚁线、`[` `]` 扩展收缩、Ctrl+F 填充、选区裁剪。
@@ -28,7 +54,7 @@ User-facing changes only. Build numbers, internal tests and documentation change
 - `.ngs` 格式 v5：整文件 CRC32 校验；v4 及更早文件仍可读。
 - 后台保存、原子替换、崩溃与切后台恢复点。
 
-## 0.11.9
+### 0.11.9
 
 - 启动图标更新为用户画作。
 - 保存提示音替换为原创音效。

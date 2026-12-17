@@ -1,18 +1,25 @@
-# 隐私说明 / Privacy
+# 隐私说明
 
-**Ngs Paint 不收集、不上传任何用户数据。**
+适用于 Ngs Paint 1.0.2。
 
-- 不联网：应用没有 `INTERNET` 权限，不包含账号、统计、广告或第三方 SDK。
-- 不申请系统权限：APK 中只有 AndroidX 自动生成的 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`（应用内广播保护），不会访问通讯录、相册、位置、麦克风或摄像头。
-- 文档保存在应用私有目录：`.ngs` 草稿、恢复点、缩略图和崩溃日志都存放在 `/Android/data/com.ngspaint.app/` 下，其他应用无法读取。
-- 崩溃日志仅在本地：下次启动时提示，可在应用内查看；不会自动发送。
-- 卸载即删除：卸载应用会删除应用私有目录中的数据。你主动导出到公共目录的文件需要自行删除。
-- 下载平台：通过 GitHub 或 Q 群下载时，平台自身可能记录下载行为；这与本应用无关。
+## 画稿与本地文件
 
-如果你在 Issues 或 Q 群反馈问题时主动附上截图、日志或画作，这些内容会由你公开或发送给作者；请先确认其中没有你不希望公开的信息。
+绘画无需注册账号，离线时也可以使用。应用在设备上保存画稿、草稿、恢复点、缩略图和设置。导入笔刷或选择首页背景、音乐时，应用读取你选择的文件。
 
----
+卸载应用会移除应用专属目录中的数据。卸载前请将重要工程备份到应用目录以外。要保留可编辑图层，请备份 `.ngs` 文件。
 
-**English summary**
+## 在线更新
 
-Ngs Paint does not collect or upload any user data. It has no `INTERNET` permission, no analytics, no ads, no accounts, and no third-party SDKs. Documents, recovery points and crash logs are stored in the app's private directory and are not transmitted. Uninstalling the app deletes its private data. Download platforms (GitHub, Q group) may log downloads independently.
+- **联网**　应用在打开或返回前台时会向 CNB 查询版本信息。当天检查成功后，你仍可点绘画界面右上角的版本号手动检查。
+- **下载与安装**　发现新版后，版本号旁显示红点。只有你点「立即更新」才会下载安装包。安装时 Android 可能会提示允许此来源安装应用，最后由你确认。
+- **传输的内容**　检查更新和下载安装包不会上传画稿、笔刷、背景、音乐或诊断日志。提供下载服务的平台可能记录访问请求。
+
+## 诊断与反馈
+
+崩溃报告和输入诊断日志保存在设备上。你可以主动分享诊断信息。GitHub Issues 中的反馈可以被公众查看，在上传截图、录屏或日志前请先检查内容。
+
+## English summary
+
+Drawing works offline and requires no account. Projects and recovery files are stored on your device. Back up important files outside the app's own storage before uninstalling.
+
+Ngs Paint contacts CNB to check for updates and downloads an APK only when you request it. Android asks you to confirm installation. Update requests do not send your drawings, brushes, media or diagnostic logs. The hosting platform may log requests. GitHub issues are public.
